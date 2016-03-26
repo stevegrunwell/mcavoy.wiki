@@ -1,0 +1,1 @@
+Welcome to McAvoy, a flexible tool to give you insights on what visitors are searching for on your WordPress site!
